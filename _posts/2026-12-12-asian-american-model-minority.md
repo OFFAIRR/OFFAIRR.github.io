@@ -9,8 +9,8 @@ date: '2026-12-12T00:00:00+08:00'
 category_group: 研究与实践
 subcategory: 社会与公共议题研究
 description: 从纽约街头暴力与梁杰财案后的公共动员出发，讨论“模范少数族裔”叙事如何遮蔽亚裔内部的阶层差异与日常安全处境。
-cover: /assets/uploads/asian-american-model-minority/cover.webp
-cover_alt: 蓝底拼贴中，梁杰财肖像旁是一块写有 Chinese Lives Matter 的绿色标语牌。
+cover: /assets/uploads/asian-american-model-minority/cover-chinese-lives-matter.webp
+cover_alt: 蓝底拼贴中，黑白人群举着扩音器和写有 Chinese Lives Matter 的绿色标语牌。
 tags:
 - 亚裔美国人
 - 模范少数族裔
