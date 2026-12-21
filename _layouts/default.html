@@ -126,7 +126,7 @@ html:has(.site-menu[open]) { overflow: hidden; }
 </head>
 <body class="{% if page.layout == 'post' %}post-page{% elsif page.url == '/' %}home-page{% elsif page.url == '/content/' or page.url == '/research/' or page.url == '/archive/' or page.editorial_topic %}section-page index-page{% elsif page.url == '/about/' or page.url == '/contact/' %}section-page dark-section{% else %}section-page{% endif %}" data-theme-color="{{ page.theme_color | default: '' | escape }}" data-reading-palette="{{ page.reading_palette | default: '' | escape }}">
 <header class="site-header">
-  <a class="wordmark" href="{{ '/' | relative_url }}">FIELD NOTES<span>Ning's field observation</span></a>
+  <a class="wordmark" href="{{ '/' | relative_url }}">OFFAIRR<span>Ning's field observation</span></a>
   <button type="button" class="site-menu-toggle" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">
     <span class="site-menu-toggle__icon" aria-hidden="true"></span>栏目
   </button>
