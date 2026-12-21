@@ -3,8 +3,8 @@ backend:
   turbo_site_id: "a9670411-9d85-4686-8e8f-bcfc6b4149ae"
   branch: main
 
-site_url: https://lindaaaaaaaaaaaaiiii.github.io
-display_url: https://lindaaaaaaaaaaaaiiii.github.io
+site_url: https://offairr.github.io
+display_url: https://offairr.github.io
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
