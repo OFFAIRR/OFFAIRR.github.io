@@ -33,8 +33,8 @@ tags:
 
 先说**「混蛋」。**即便我深信「不同文化养育不同价值观」和「世界上什么人都有」这两条深刻理论，但这群人的所作所为还是无数次刷新了我对婚姻、家庭、工作、朋友、爱情、生育、性等一系列与人类行为与社会环境息息相关的要素。偷窃、滥交、欺骗、杀人、放火、出轨、诈骗、藏尸、吸毒……基本上你能想到的极其恶劣又出格的行为，都能在这群人身上找到对应的案例。
 
-<figure class="article-figure">
-  <img src="{{ '/assets/uploads/shameless-20261229-02.jpg' | relative_url }}" alt="Gallagher 一家拼贴" loading="lazy">
+<figure class="article-figure" style="width: min(820px, calc(100% - 32px));">
+  <img src="{{ '/assets/uploads/shameless-20261229-02.jpg' | relative_url }}" alt="Gallagher 一家拼贴" loading="lazy" style="width: 100%; max-width: 100%; height: auto;">
 </figure>
 
 之所以选「混蛋」这个词，是因为它是唯一一个能相对全面地概括他们行为、同时又不至于显得过分肮脏的书面词语。同时，这个词也保留了一定的中性色彩，因为这些客观存在的破事并不意味着这群人彻底丧失了人性。恰恰相反，混蛋归混蛋，但与此同时，混蛋也保有人性和善良底色。在大多数时刻，混蛋们「充满人性的底色」远远高于某些养尊处优的「上等阶层」。
@@ -57,8 +57,8 @@ tags:
 
 大部分人都很喜欢用「选择」这个词来评价一个人的人生，基本上遵循「你的人生都是你主动选择出来的」的观点。按照这个逻辑，这家子跳进屎坑的行为就是他们自找的。但我更相信除了自身因素，这些选择背后都有相应的经济和社会成本，并不是所有人都有足够的资源、能力和支撑为自己的选择，哪怕是在2026年，依然有无数人面临「不得不」的选择。**要求一些连基本生存都成问题的人拥有更长远的目光、更健康的情绪管理能力和更高尚的道德品质，本身就是一件充满「阶级俯视」的味道**。
 
-<figure class="article-figure">
-  <img src="{{ '/assets/uploads/shameless-20261229-03.jpg' | relative_url }}" alt="蓝底拼贴与 fuck you 字样" loading="lazy">
+<figure class="article-figure" style="width: min(820px, calc(100% - 32px));">
+  <img src="{{ '/assets/uploads/shameless-20261229-03.jpg' | relative_url }}" alt="蓝底拼贴与 fuck you 字样" loading="lazy" style="width: 100%; max-width: 100%; height: auto;">
 </figure>
 
 **「站在岸上的人当然更加擅长指导别人应该如何游泳**，**不了解具体处境就不要妄加评论」**可以看作是剧里「fuck you, fuck you, and fuck you」的内涵之一。
@@ -73,8 +73,8 @@ tags:
 
 这个家庭没有稳定的经济来源，没有称职的父母，没有合理的教育方式，这些都可以看作是培育他们倒霉生活的“土壤”，但这群人却又可以拥有一种近乎统一的「family first」凝聚力。很明显这种家庭关系用今天的流行词来说就是「有毒的」，但当其中某个人真遇到麻烦时，其他人又往往会以各种意想不到的方式参与进来解决问题。当我天真地以为这一家人将逐渐步入温馨时，马上就会出现意想不到的闹剧打破幻觉，让家庭气氛回归杂乱无序，回归日常。
 
-<figure class="article-figure">
-  <img src="{{ '/assets/uploads/shameless-20261229-04.jpg' | relative_url }}" alt="Gallagher 家人蓝底拼贴" loading="lazy">
+<figure class="article-figure" style="width: min(820px, calc(100% - 32px));">
+  <img src="{{ '/assets/uploads/shameless-20261229-04.jpg' | relative_url }}" alt="Gallagher 家人蓝底拼贴" loading="lazy" style="width: 100%; max-width: 100%; height: auto;">
 </figure>
 
 这不是一种健康的、值得推崇的家庭关系与价值观念，但却让我看到了家庭关系的另一种可能性：家人不一定是最值得尊敬的人，也不一定是永远正确、永远可靠的人。很多时候，他们只是与你共享一段生活经历而已。
@@ -87,8 +87,8 @@ tags:
 
 很明显，我过分羡慕他们的精神状态。但这并不意味着认同。我的价值观赋予我不赞同的自由，也赋予我认为「这群人中的绝大多数都是混蛋」的认知，但这并不妨碍我将他们面对问题的方式视为一种「哲学」。哲学从来就不是什么高深的词汇，多年的处世经验就可以被看作是生活哲学。
 
-<figure class="article-figure">
-  <img src="{{ '/assets/uploads/shameless-20261229-05.jpg' | relative_url }}" alt="剧中台词：人生苦短，何不及时行乐" loading="lazy">
+<figure class="article-figure" style="width: min(820px, calc(100% - 32px));">
+  <img src="{{ '/assets/uploads/shameless-20261229-05.jpg' | relative_url }}" alt="剧中台词：人生苦短，何不及时行乐" loading="lazy" style="width: 100%; max-width: 100%; height: auto;">
 </figure>
 
 「等待苦尽甘来然后再进行下一步」的生活哲学基本贯穿了我过去多年的生活。但Gallagher一家显然不太认可这套逻辑，他们的生活几乎从来没有一个被明确称为「苦尽甘来」的人生阶段，可这并不妨碍他们在每次大难临头时度过一个不错的夜晚。问题没有得到解决，但今天值得高兴的事情并不会因此失去它的价值。
@@ -97,6 +97,6 @@ tags:
 
 年末临近，糟心事依旧没有好兆头，但南区这群人在心理层面确实帮我续了续命。失望之时看看人家的处世心态某种程度上也成了我的生活哲学，作为「摇摆阶层」，与其担心阶层滑落，不如过好当下，反正总有一天也会滑落，只是时间长短问题罢了。
 
-<figure class="article-figure">
-  <img src="{{ '/assets/uploads/shameless-20261229-06.jpg' | relative_url }}" alt="剧中 Frank 的台词截图" loading="lazy">
+<figure class="article-figure" style="width: min(820px, calc(100% - 32px));">
+  <img src="{{ '/assets/uploads/shameless-20261229-06.jpg' | relative_url }}" alt="剧中 Frank 的台词截图" loading="lazy" style="width: 100%; max-width: 100%; height: auto;">
 </figure>
