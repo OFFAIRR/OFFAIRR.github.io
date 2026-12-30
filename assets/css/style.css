@@ -2590,3 +2590,30 @@ body.post-page .article--compact-images .prose > figure .story-portrait {
     flex-basis: calc((100% - 18px) / 2);
   }
 }
+
+
+/* Shameless: a cover-matched cobalt reading palette, scoped to this story. */
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) {
+  --ink: #f5f6fb;
+  --muted: #c1c9e4;
+  --line: rgba(225,231,255,.22);
+  --accent: #b7c7ff;
+  --paper: #202d58;
+  --soft: #293864;
+  color: var(--ink) !important;
+  background: linear-gradient(155deg, #293c79 0%, #202d58 35%, #171f40 100%) !important;
+}
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) :is(.site-main, .site-footer) { background: transparent !important; }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .site-header { background: #202d58 !important; }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) :is(.article, .wordmark, .site-menu-toggle, .prose p, .prose h2, .prose h3, .prose h4, .prose strong, .prose em) { color: var(--ink); }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .prose { color: var(--ink) !important; }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) :is(.back-link, .back-link .button-en, .wordmark span, .tag-row, .article-end, .site-footer) { color: var(--muted); }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) :is(.site-header, .site-footer, .tag-row, .footnotes) { border-color: var(--line); }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .prose a { color: var(--accent); text-decoration-color: var(--accent); }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .prose blockquote { background: var(--soft); color: var(--ink); border-left-color: var(--accent); }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .article--reading { --reading-paper: #202d58; }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .article--reading .article-hero.article-hero--immersive { background: #202d58; }
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .article--reading .article-hero--immersive .article-hero__shade {
+  background: linear-gradient(to top, rgba(16,24,51,.82), transparent 65%), linear-gradient(to right, rgba(18,28,61,.44), transparent 74%);
+}
+body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .reading-progress__bar { background: var(--accent); }
