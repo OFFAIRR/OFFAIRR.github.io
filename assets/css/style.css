@@ -2617,3 +2617,31 @@ body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src
   background: linear-gradient(to top, rgba(16,24,51,.82), transparent 65%), linear-gradient(to right, rgba(18,28,61,.44), transparent 74%);
 }
 body.post-page:is([data-reading-palette="cobalt"], :has(.article-hero__image[src$="/shameless-20261229-01.jpg"])) .reading-progress__bar { background: var(--accent); }
+
+
+/* New Year essay: winter blue, warm paper and bronze cover palette */
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) {
+  --ink: #f5ecdf;
+  --muted: #d1c1ad;
+  --line: rgba(239, 220, 193, .24);
+  --accent: #e4b47d;
+  --paper: #2b2524;
+  --soft: rgba(204, 160, 121, .14);
+  color: var(--ink) !important;
+  background: radial-gradient(ellipse at 18% 0%, rgba(204,160,121,.38), transparent 42%), radial-gradient(ellipse at 88% 18%, rgba(147,168,177,.28), transparent 45%), linear-gradient(135deg, #241d1c 0%, #4a342c 40%, #29353b 74%, #1d2b35 100%) !important;
+}
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"])::before {
+  background: radial-gradient(ellipse at 20% 5%, rgba(239,224,199,.18), transparent 45%), radial-gradient(ellipse at 85% 50%, rgba(147,168,177,.14), transparent 55%);
+}
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) :is(.site-main, .site-footer) { background: transparent !important; }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .site-header { background: rgba(36,29,28,.72) !important; backdrop-filter: blur(12px); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) :is(.article, .wordmark, .prose p, .prose h2, .prose h3, .prose h4, .prose strong, .prose em) { color: var(--ink); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .prose { color: var(--ink) !important; }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) :is(.back-link, .back-link .button-en, .wordmark span, .tag-row, .article-end, .site-footer) { color: var(--muted); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) :is(.site-header, .site-footer, .tag-row, .footnotes) { border-color: var(--line); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .prose a { color: var(--accent); text-decoration-color: var(--accent); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .prose blockquote { background: rgba(204,160,121,.13); color: #f0dfc9; border-left-color: var(--accent); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .article--reading { --reading-paper: #342a27; }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .article--reading .article-hero.article-hero--immersive { background: #2d2523; }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .article--reading .article-hero--immersive .article-hero__shade { background: linear-gradient(to top, rgba(28,38,44,.86), transparent 66%), linear-gradient(to right, rgba(54,34,27,.42), transparent 76%); }
+body.post-page:has(.article-hero__image[src$="/two-new-years-20270102-cover.webp"]) .reading-progress__bar { background: var(--accent); }
